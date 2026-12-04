@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width-device-width. initial-scale=1.0>
+	<meta name="author" content="Ben Bolger">
+	<title>OFF THE RECORD</title>
+	<link rel="manifest" href="manifest.json">
+	<link rel="icon" href="imgs/icon-192-192.png" type="image/x-icon"/>
+	<link href="assets/css/style.css" rel="stylesheet" text="text/css">
+	<link rel="apple-touch-icon" href="imgs/icon-192-192.png">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="apple-mobile-web-app-title" content="Sample PWA UI Prog 21/22">
+	<meta name="msapplication-TileImage" content="images/icon-144.png">
+	<meta name="msapplication-TileColor" content="#FFFFFF">
+</head>
+<body>
+	<div class="home-content">
+		<h1 id="main-header">OFF THE RECORD</h1>
+	
+		<form name="helloForm" method="get" action="gameplay.html" onsubmit="validateForm()">
+			<label>Enter Username: <input type="text" name="name"></label>
+			<input type="submit" value="START GAME">
+		</form>
+
+		<div class="keybinds">
+			<h2>Controls</h2>
+			<ul>
+				<li><span>W A S D</span> Move</li>
+				<li><span>Shift</span> Sprint</li>
+				<li><span>F</span> Toggle Flashlight</li>
+				<li><span>I</span> Debug Mode</li>
+			</ul>
+		</div>
+	</div>
+
+	<div id="modal">
+		<div class="modal-content">
+			<span class="close">&times;</span>
+			<p>We've detected a previous session on this device before. <br>Exisiting local data:</p>
+			<code class="present-saved-data"></code>
+			<p>Would you like to reload your previous saved data?</p>
+			<button class="saved-data-accept">Restore saved game</button>
+			<button class="saved-data-refusal">No, start fresh</button>
+		</div>
+	</div>
+
+	<script type="text/javascript" src="assets/js/initial.js"></script>
+	
+</body>
+</html>
