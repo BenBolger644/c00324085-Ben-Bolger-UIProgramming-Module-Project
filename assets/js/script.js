@@ -82,7 +82,7 @@ function formatTime(totalSeconds) // takes one parameter, 125 seconds = 2:05m
 function addName()
 {
     let header = document.getElementById("main-header"); // finds the html element with the Id of "main-header"
-    header.innerHTML = username + " Is Escaping..."; // combines the username entered on the main menu with the text
+    //header.innerHTML = username + " Is Escaping..."; // combines the username entered on the main menu with the text
 }
 
 addName(); // runs the above function
